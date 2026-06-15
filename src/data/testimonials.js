@@ -1,0 +1,42 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Rohan Deshpande',
+    role: 'Business Traveller',
+    rating: 5,
+    text: 'Booked the Aura for an early airport drop. Driver arrived 10 minutes early, spotless car, smooth ride. Easily the most reliable cab service in Pune.',
+    avatar: 'https://i.pravatar.cc/120?img=12',
+  },
+  {
+    id: 2,
+    name: 'Sneha Kulkarni',
+    role: 'Family Trip · Mahabaleshwar',
+    rating: 5,
+    text: 'We took the Ertiga for a family weekend getaway. Super comfortable for 6 of us, the driver was patient and knew all the best spots. Highly recommended!',
+    avatar: 'https://i.pravatar.cc/120?img=45',
+  },
+  {
+    id: 3,
+    name: 'Amit Sharma',
+    role: 'Outstation · Shirdi',
+    rating: 5,
+    text: 'Outstation trip to Shirdi in the Dzire was excellent. Transparent pricing, no last-minute charges, and a very safe driver. Will book again.',
+    avatar: 'https://i.pravatar.cc/120?img=33',
+  },
+  {
+    id: 4,
+    name: 'Priya Nair',
+    role: 'Corporate Client',
+    rating: 5,
+    text: 'We use Shree Vateshwar for all our client pickups. Always punctual, professional and well-presented vehicles. Their corporate billing is hassle-free.',
+    avatar: 'https://i.pravatar.cc/120?img=20',
+  },
+  {
+    id: 5,
+    name: 'Vikram Patil',
+    role: 'Weekend Getaway · Lonavala',
+    rating: 5,
+    text: 'Last-minute weekend booking and they sorted everything within an hour. Clean car, friendly driver, and great value. Five stars from us.',
+    avatar: 'https://i.pravatar.cc/120?img=15',
+  },
+]

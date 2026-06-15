@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    scroll-behavior: smooth;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-beige-100 text-royal-950 font-sans antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    @apply bg-royal-700 text-beige-100;
+  }
+}
+
+@layer components {
+  .container-px {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  /* Glassmorphism surface */
+  .glass {
+    @apply border border-white/50 bg-white/60 backdrop-blur-xl;
+  }
+
+  .glass-dark {
+    @apply border border-white/10 bg-royal-900/40 backdrop-blur-xl;
+  }
+
+  /* Gradient royal text */
+  .text-gradient {
+    @apply bg-gradient-to-r from-royal-700 via-royal-600 to-royal-500 bg-clip-text text-transparent;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-royal-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply btn bg-royal-700 text-beige-100 shadow-card hover:bg-royal-800 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply btn border border-royal-200 bg-white/70 text-royal-700 hover:border-royal-400 hover:bg-white;
+  }
+
+  .btn-whatsapp {
+    @apply btn bg-[#25D366] text-white shadow-card hover:bg-[#1ebe5a] hover:-translate-y-0.5;
+  }
+
+  .section {
+    @apply py-20 sm:py-24 lg:py-28;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-royal-200 bg-white/70 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-royal-700;
+  }
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #faf7f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #bccaff;
+  border-radius: 9999px;
+  border: 2px solid #faf7f0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6079f9;
+}
+
+/* Swiper overrides */
+.swiper-pagination-bullet {
+  background: #2541b2 !important;
+  opacity: 0.3;
+}
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  width: 22px !important;
+  border-radius: 9999px !important;
+}
